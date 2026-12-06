@@ -1,75 +1,110 @@
-# Yemek-Sepeti-Clone
+# 🍔 Yemek-Sepeti-Clone
 
-Basit bir Yemek Sepeti klonu — React + Vite + Redux + Tailwind ile hazırlanmış örnek uygulama.
+**React, Vite, Redux ve Tailwind CSS** kullanılarak geliştirilmiş, Yemeksepeti'nden ilham alan örnek yemek sipariş uygulaması.
 
-## Açıklama
+## 📌 Proje Hakkında
 
-Bu proje, eğitim amaçlı geliştirilmiş bir yemek sipariş uygulaması klonudur. Uygulama restoranları, ürünleri ve sepete ekleme/çıkarma işlemlerini içerir.
+Yemek-Sepeti-Clone, kullanıcıların restoranları ve ürünleri görüntüleyebildiği, ürünleri sepetlerine ekleyip çıkarabildiği ve sipariş bilgilerini inceleyebildiği eğitim amaçlı bir web uygulamasıdır.
 
-## Ekran Görüntüsü
+Proje; React ile bileşen tabanlı arayüz geliştirme, Redux ile global durum yönetimi ve json-server ile örnek API kullanımı konularını uygulamalı olarak ele almaktadır.
 
-![](./thunksepeti.gif)
+## 📸 Ekran Görüntüsü
 
-## Öne çıkan özellikler
+![Yemek-Sepeti-Clone](./thunksepeti.gif)
 
-- Restoran ve ürün listesi
-- Ürünleri sepete ekleme / çıkarma
-- Sipariş bilgisi sayfası
-- Basit global durum yönetimi için Redux kullanımı
+## ✨ Öne Çıkan Özellikler
 
-## Teknolojiler
+- **Restoran Listeleme:** Restoranları görüntüleme.
+- **Ürün Listeleme:** Restoranlara ait ürünleri inceleme.
+- **Sepet Yönetimi:** Ürünleri sepete ekleme ve sepetten çıkarma.
+- **Sipariş Bilgileri:** Sipariş detaylarının görüntülendiği sayfa.
+- **Global Durum Yönetimi:** Redux ile uygulama genelindeki verilerin yönetimi.
+- **Örnek API:** json-server ile yerel sahte API kullanımı.
+- **Modern Arayüz:** Tailwind CSS ile stillendirilmiş kullanıcı arayüzü.
 
-- React (Vite)
-- Redux
-- Tailwind CSS
-- json-server (örnek API için)
+## 🛠️ Kullanılan Teknolojiler
 
-## Kurulum
+| Teknoloji | Kullanım Amacı |
+|---|---|
+| React | Bileşen tabanlı kullanıcı arayüzü |
+| Vite | Geliştirme sunucusu ve derleme aracı |
+| Redux | Global durum yönetimi |
+| Tailwind CSS | Arayüz tasarımı ve stillendirme |
+| json-server | Örnek REST API oluşturma |
+| JavaScript | Uygulama mantığı |
 
-Ön koşullar: Node.js ve npm yüklü olmalıdır.
+## 🧱 Teknoloji Mimarisi
 
-1. Bağımlılıkları yükleyin:
+Proje, React'in bileşen tabanlı yapısı üzerine kurulmuştur.
 
+- **Frontend:** React ile sayfa ve bileşen yönetimi.
+- **State Management:** Redux ile sepet ve uygulama durumunun yönetimi.
+- **API:** json-server üzerinden örnek verilerin sunulması.
+- **Styling:** Tailwind CSS ile responsive arayüz geliştirme.
+- **Build Tool:** Vite ile hızlı geliştirme ve üretim derlemesi.
+
+## 🎨 Tasarım Yaklaşımı
+
+Uygulama, yemek sipariş platformlarının temel kullanım akışını örnek alarak hazırlanmıştır.
+
+- Restoran ve ürün odaklı içerik yapısı.
+- Kolay anlaşılır sepet işlemleri.
+- Sayfalar arasında düzenli kullanıcı akışı.
+- Tailwind CSS ile esnek ve düzenlenebilir arayüz.
+
+## 🚀 Kurulum ve Çalıştırma
+
+Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz.
+
+**Gereksinimler:**
+- Node.js
+- npm
+
+**1. Repoyu klonlayın:**
+
+```bash
+git clone https://github.com/furkan-culha/Yemek-Sepeti-Clone.git
 ```
+
+**2. Proje klasörüne girin:**
+
+```bash
+cd Yemek-Sepeti-Clone
+```
+
+**3. Bağımlılıkları yükleyin:**
+
+```bash
 npm install
 ```
 
-2. Sahte API sunucusunu başlatın (opsiyonel, proje kökünde `db.json` mevcut):
+**4. Örnek API sunucusunu başlatın:**
 
-```
+```bash
 npx json-server --watch db.json --port 5000
 ```
 
-3. Geliştirme sunucusunu başlatın:
+**5. Geliştirme sunucusunu başlatın:**
 
-```
+```bash
 npm run dev
 ```
 
-Üretim derlemesi oluşturmak için:
+Uygulama, Vite tarafından belirtilen yerel adreste açılacaktır.
 
-```
+**Üretim derlemesi oluşturmak için:**
+
+```bash
 npm run build
 npm run preview
 ```
 
-## Proje yapısı (özet)
+## 📝 Geliştirme Notları
 
-- `src/` — uygulama kaynağı
-  - `api/` — API çağrıları
-  - `components/` — tekrar kullanılabilir bileşenler
-  - `pages/` — sayfa bileşenleri (`home`, `restaurant`, `cart`)
-  - `redux/` — `store.js`, `actions/`, `reducers/`
+- `db.json` dosyası örnek verileri içerir ve json-server ile kullanılabilir.
+- API sunucusu, uygulamanın kullandığı örnek verileri sağlamak için ayrı olarak çalıştırılmalıdır.
+- Vite ve Tailwind CSS yapılandırmaları proje içerisinde bulunmaktadır.
 
-## Notlar
+## ⚖️ Lisans
 
-- `db.json` içindeki veriler örnek amaçlıdır; json-server ile kolayca kullanılabilir.
-- Tailwind ve Vite konfigürasyonları proje içinde hazırdır.
-
-## Lisans
-
-Bu proje örnek/ödev amaçlıdır. İsterseniz lisansı `MIT` olarak ayarlayabilirsiniz.
-
----
-
-İlgili değişiklikleri commit / push yapmamı isterseniz söyleyin; yardımcı olayım.
+Bu proje eğitim ve kişisel gelişim amacıyla hazırlanmıştır. Herhangi bir resmi Yemeksepeti uygulaması değildir.
