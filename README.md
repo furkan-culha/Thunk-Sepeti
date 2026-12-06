@@ -1,6 +1,6 @@
-# 🍔 Yemek-Sepeti-Clone
+# 🍔 Thunk-Sepeti
 
-**React, Vite, Redux ve Tailwind CSS** kullanılarak geliştirilmiş, Yemeksepeti'nden ilham alan örnek yemek sipariş uygulaması.
+**React, Vite, Redux ve Tailwind CSS** kullanılarak geliştirilmiş, örnek yemek sipariş uygulaması.
 
 ## 📌 Proje Hakkında
 
@@ -63,13 +63,13 @@ Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları izleye
 **1. Repoyu klonlayın:**
 
 ```bash
-git clone https://github.com/furkan-culha/Yemek-Sepeti-Clone.git
+git clone https://github.com/furkan-culha/Thunk-Sepeti.git
 ```
 
 **2. Proje klasörüne girin:**
 
 ```bash
-cd Yemek-Sepeti-Clone
+cd Thunk-Sepeti-Clone
 ```
 
 **3. Bağımlılıkları yükleyin:**
